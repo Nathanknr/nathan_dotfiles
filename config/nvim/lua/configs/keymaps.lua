@@ -90,6 +90,9 @@ vim.api.nvim_create_autocmd("BufWritePre", {
 		if vim.bo.filetype == "markdown" or vim.bo.filetype == "diff" then
 			return
 		end
+		if vim.fn.mode():find("^[iR]") then
+			return
+		end
 		local view = vim.fn.winsaveview()
 		vim.cmd([[keeppatterns %s/\s\+$//e]])
 		vim.fn.winrestview(view)
