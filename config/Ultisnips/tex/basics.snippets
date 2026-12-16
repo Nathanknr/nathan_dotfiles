@@ -22,7 +22,7 @@ endsnippet
 
 context "math()"
 snippet cc "subset" Ai
-\subset 
+\subset
 endsnippet
 
 context "math()"
@@ -47,7 +47,7 @@ snippet "([\W_])bv" "bold vector" rA
 `!p snip.rv = match.group(1)`\bm{${1:${VISUAL:}}}$0
 endsnippet
 
-snippet inn "inner product" iA 
+snippet inn "inner product" iA
 \langle $1 \rangle $0
 endsnippet
 
@@ -108,7 +108,13 @@ endsnippet
 
 context "math()"
 snippet "([^a-zA-Z0-9\\])eqq" "\equiv" rA
-`!p snip.rv = match.group(1)`\equiv 
+`!p snip.rv = match.group(1)`\equiv
+endsnippet
+
+snippet dm "Math" wA
+\[
+${1:${VISUAL}}
+.\] $0
 endsnippet
 
 context "math()"
@@ -158,7 +164,7 @@ snippet "([\W_\\])bb" "\bar" rA
 endsnippet
 
 snippet UU "cup" iA
-\cup 
+\cup
 endsnippet
 
 snippet uuu "bigcup" iA
@@ -179,12 +185,12 @@ endsnippet
 
 context "math()"
 snippet >> "\implies" Ai
-\implies 
+\implies
 endsnippet
 
 context "math()"
 snippet << "\implies" Ai
-\impliedby 
+\impliedby
 endsnippet
 
 
@@ -279,7 +285,7 @@ endsnippet
 
 
 
-snippet ddd "The three dots in latex" A 
+snippet ddd "The three dots in latex" A
 \dots
 endsnippet
 
@@ -319,19 +325,19 @@ endsnippet
 # APPROXIMATELY EQUAL - numerical methods workhorse
 context "math()"
 snippet aj "approx" iA
-\approx 
+\approx
 endsnippet
 
 # SUBSET - real analysis topology
 context "math()"
 snippet sf "subset" iA
-\subseteq 
+\subseteq
 endsnippet
 
 # ELEMENT OF - real analysis set membership
 context "math()"
 snippet sl "in/element" iA
-\in 
+\in
 endsnippet
 
 # EXPECTATION - statistics
@@ -353,31 +359,31 @@ endsnippet
 
 
 context "math()"
-snippet sxy "Alternative notation for covariance" iA 
+snippet sxy "Alternative notation for covariance" iA
 S_{xy}$0
 endsnippet
 
 context "math()"
-snippet cdd "covariance" iA 
+snippet cdd "covariance" iA
 \text{Cov}(x,y)$0
 endsnippet
 
 
 context "math()"
-snippet syy "Alternative notation for variance of variable y" iA 
+snippet syy "Alternative notation for variance of variable y" iA
 S_{xx}$0
 endsnippet
 
-snippet aii "indexed" iA 
+snippet aii "indexed" iA
 a_{i}$0
 endsnippet
-snippet bii "b indexed" iA 
+snippet bii "b indexed" iA
 b_{i}$0
 endsnippet
 
 
 
-snippet wii "w indexed" iA 
+snippet wii "w indexed" iA
 w_{i}$0
 endsnippet
 
@@ -404,13 +410,13 @@ endsnippet
 # SUPREMUM - real analysis
 context "math()"
 snippet supm "supremum" iA
-\sup 
+\sup
 endsnippet
 
-# INFIMUM - real analysis  
+# INFIMUM - real analysis
 context "math()"
 snippet infm "infimum" iA
-\inf 
+\inf
 endsnippet
 
 context "math()"
@@ -428,12 +434,12 @@ snippet vv "vector" Ai
 endsnippet
 
 context "math()"
-snippet RR "Real number \mathbb{R}" Ai 
+snippet RR "Real number \mathbb{R}" Ai
 \mathbb{R}
 endsnippet
 
 context "math()"
-snippet NN "Natural number" Ai 
+snippet NN "Natural number" Ai
 \mathbb{N}
 endsnippet
 
@@ -441,7 +447,7 @@ endsnippet
 priority 99
 context "math()"
 snippet hh "to" iA
-\to 
+\to
 endsnippet
 
 
@@ -450,7 +456,7 @@ snippet tt "Typewriter command in latex"
 \texttt{${1:${VISUAL:}}}$0
 endsnippet
 
-snippet cr "A snippet I created for cref package" 
+snippet cr "A snippet I created for cref package"
 \cref{${1:${VISUAL:}}}$0
 endsnippet
 
@@ -478,7 +484,7 @@ $1 & \leq $2 \\\ $0
 endsnippet
 
 # How to active $$$$ via mm
-# I want it to activate everytime I type mm that's not after any alphanumerica character right 
+# I want it to activate everytime I type mm that's not after any alphanumerica character right
 # I want the new thing to go on a new line
 # I want the thing to also work in visual mode
 context "math()"
@@ -533,7 +539,7 @@ endsnippet
 #f(`!p snip.rv = match.group(1)`)$0
 #endsnippet
 
-snippet koma "Template for Koma document" 
+snippet koma "Template for Koma document"
 \documentclass{scrartcl}
 \usepackage{graphicx} % Required for inserting images
 \usepackage{amsmath}
@@ -566,7 +572,7 @@ endsnippet
 
 context "math()"
 snippet sum "sum" w
-\sum_{i=${1:1}}^{${2:\infty}} ${3:a_i z^i}
+\sum_{$1=${2:1}}^{${3:\infty}} ${4:a_i z^i}
 endsnippet
 
 context "math()"
@@ -591,12 +597,12 @@ endsnippet
 
 context "math()"
 snippet EE "exists" iA
-\exists 
+\exists
 endsnippet
 
 context "math()"
 snippet AA "forall" iA
-\forall 
+\forall
 endsnippet
 
 #context "math()"
@@ -631,7 +637,7 @@ snippet '(?<!\\)(arcsin|arccos|arctan|arccot|arcsc|arcsec|zeta)' "auto-backslash
 \\`!p snip.rv = match.group(1)`\left( $1\right)$0
 endsnippet
 
-priority 300 
+priority 300
 context "math()"
 snippet '(?<!\\)(sin|cos|cot|csc|sec)' "auto-backslash math functions" rA
 \\`!p snip.rv = match.group(1)`\left( $1\right)$0
