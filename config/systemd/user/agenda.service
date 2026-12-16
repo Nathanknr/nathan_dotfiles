@@ -1,0 +1,6 @@
+[Unit]
+Description=Cache Google Calendar events for conky
+
+[Service]
+Type=oneshot
+ExecStart=%h/nathan_dotfiles/config/conky/get-cal.sh
