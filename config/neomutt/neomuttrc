@@ -9,7 +9,7 @@ set mailcap_path = "/home/nathan/.config/neomutt/mailcap"
 
 set mail_check_stats
 auto_view text/html
-alternative_order text/html text/plain 
+alternative_order text/html text/plain
 
 # Load Personal account by default
 source ~/.config/neomutt/gmail.muttrc

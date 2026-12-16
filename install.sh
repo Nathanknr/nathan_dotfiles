@@ -34,7 +34,7 @@ link_hidden_path() {
 
 cd "$HOME" || exit 1
 
-link_dot_path gitconfig 
+link_dot_path gitconfig
 link_dot_path bashrc
 #link_dot_path chktexrc
 #link_dot_path eslintrc.yaml

@@ -1,7 +1,7 @@
-zoxide init fish | source 
+zoxide init fish | source
 function tt
 	taskwarrior-tui --report list
-end 
+end
 
 set -gx EDITOR nvim
 set -gx VISUAL nvim
