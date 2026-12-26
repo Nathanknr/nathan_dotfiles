@@ -21,6 +21,12 @@ return {
 					semanticTokens = "disable",
 				},
 			})
+			vim.lsp.config("lastlint", {
+				cmd = { "lastlint-lsp" },
+				filetypes = { "tex", "plaintex" },
+				root_markers = { ".git" },
+			})
+			vim.lsp.enable("lastlint")
 		end,
 	},
 	{
