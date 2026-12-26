@@ -1,3 +1,8 @@
+--- Before you had to install lsp yourself and configure it.
+--- Now mason will install it.
+--- nvim lspconfig will configure that tedious config you had to do
+--- mason-lspconfig will hook the mason install tothe nvim lsp config
+
 return {
 	{
 		"mason-org/mason.nvim",
